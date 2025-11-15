@@ -1,0 +1,2546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services: Creative Solutions to Elevate Your Brand</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" href="img/logo/android-chrome-512x512.png" type="image/png">
+</head>
+<style>
+    .custom-navbar {
+        width: 100%;
+        background: #000;
+        color: #fff;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1050;
+    }
+
+    .custom-navbar .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.5rem 1rem;
+        box-sizing: border-box;
+        position: relative;
+    }
+
+    .custom-navbar .nav-logo img {
+        height: 36px;
+        display: block;
+    }
+
+    .custom-navbar .nav-links {
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    .custom-navbar .nav-link {
+        color: #fff;
+        text-decoration: none;
+        padding: 0.4rem 0.6rem;
+        display: inline-flex;
+        align-items: center;
+        font-weight: 500;
+    }
+
+    .custom-navbar .nav-toggle {
+        display: none;
+        background: none;
+        border: none;
+        width: 44px;
+        height: 44px;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .custom-navbar .bar {
+        width: 26px;
+        height: 3px;
+        background: #fff;
+        margin: 4px 0;
+        border-radius: 2px;
+        transition: transform 0.25s ease, opacity 0.2s ease;
+        display: block;
+    }
+
+    /* hide the close button by default; only show it on small screens when the drawer is open */
+    .custom-navbar .nav-close {
+        display: none;
+    }
+
+    /* ensure content isn't hidden under fixed navbar */
+    body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    }
+
+    /* Mobile / tablet behaviour */
+    @media (max-width: 900px) {
+        .custom-navbar .nav-toggle {
+            display: flex;
+        }
+
+        /* make the nav-links an off-canvas drawer */
+        .custom-navbar .nav-links {
+            position: fixed;
+            top: 0;
+            right: 0;
+            height: 100vh;
+            width: 260px;
+            max-width: 80vw;
+            background: #111;
+            transform: translateX(100%);
+            transition: transform 0.28s ease;
+            flex-direction: column;
+            padding-top: 80px;
+            /* leave room for logo / toggle */
+            gap: 0;
+            box-shadow: -8px 0 24px rgba(0, 0, 0, 0.35);
+            z-index: 1040;
+        }
+
+        .custom-navbar .nav-links.open {
+            transform: translateX(0);
+        }
+
+        .custom-navbar .nav-link {
+            padding: 14px 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+            width: 100%;
+        }
+
+        .custom-navbar .nav-close {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: transparent;
+            color: #fff;
+            border: none;
+            font-size: 28px;
+            line-height: 1;
+            width: 40px;
+            height: 40px;
+            display: none;
+            /* hidden by default; shown only at small widths when open */
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1050;
+        }
+
+        .custom-navbar .nav-close:focus {
+            outline: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 6px;
+        }
+
+        /* make sure mobile drawer has visible background and readable links */
+        .custom-navbar .nav-links {
+            background: #111;
+        }
+
+        .custom-navbar .nav-links .nav-link {
+            color: #fff;
+        }
+
+        /* hamburger -> X animation */
+        .custom-navbar .nav-toggle.open .bar:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+
+        .custom-navbar .nav-toggle.open .bar:nth-child(2) {
+            opacity: 0;
+            transform: scaleX(0);
+        }
+
+        .custom-navbar .nav-toggle.open .bar:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+    }
+
+    /* lock body scroll while mobile nav is open */
+    .no-scroll {
+        overflow: hidden;
+    }
+
+    /* Show close button only on very small screens when drawer is open */
+    @media (max-width: 600px) {
+
+        /* show close only when the drawer is open */
+        .custom-navbar .nav-links.open .nav-close {
+            display: inline-flex;
+        }
+    }
+</style>
+<style>
+    /* Main Section Container */
+
+    body,
+    html {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        /* Ensure full height */
+        box-sizing: border-box;
+        /* Include padding and border in the element's total width and height */
+    }
+
+
+    .company-service-section {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .company-service-section video.bg-video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -2;
+    }
+
+    .company-service-section::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.45);
+        /* Dark overlay */
+        z-index: -1;
+    }
+
+
+    /* Heading Group */
+    .company-service-heading-group {
+        margin-bottom: 30px;
+        /* Space between heading and paragraph */
+        max-width: 800px;
+        /* Constrain width for better readability */
+    }
+
+    /* Large Headings */
+    .company-main-title {
+        font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+        font-size: 6.5rem;
+        /* Adjust size to match visual scale */
+        font-weight: 800;
+        /* Very bold */
+        color: #073c74;
+        /* Dark text color */
+        line-height: 1.1;
+        /* Tighter line height for large text */
+        margin: 0;
+        /* Remove default margins */
+    }
+
+    /* Specific styling for the first letter to match image (lowercase 'o' looking like 'Ø') */
+    .company-main-title .first-char-manipulation {
+        /* This is a visual approximation. A custom font with this glyph would be ideal. */
+        /* For 'Poppins', we'll rely on its natural 'O' or could use a different font */
+        /* Or, if the specific 'Ø' character is desired, it would need to be an SVG/image or a font that supports it */
+        /* For now, we'll keep it as a regular 'O' but make it distinct if possible through font-variant or letter spacing */
+        display: inline-block;
+        transform: rotate(0deg);
+        /* No rotation for Poppins 'O' */
+        /* If it was a custom font where 'O' looks like 'Ø', no special CSS needed here beyond font-family */
+    }
+
+
+    /* Description Paragraph */
+    .company-service-description {
+        /* font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif; */
+        font-size: 22px;
+        /* Adjust size to match visual scale */
+        font-weight: 400;
+        /* Regular weight for description */
+        color: #333333;
+        /* Slightly lighter than headings */
+        line-height: 1.5;
+        max-width: 600px;
+        /* Constrain width for better readability */
+        margin: 0 auto;
+        /* Center the paragraph */
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+        .company-main-title {
+            font-size: 50px;
+            /* Smaller font for smaller screens */
+        }
+
+        .company-service-description {
+            font-size: 18px;
+            /* Smaller font for smaller screens */
+        }
+    }
+
+    @media (max-width: 480px) {
+        /* .company-main-title {
+          
+        } */
+
+        .company-service-description {
+            font-size: 15px;
+            max-width: 90%;
+        }
+    }
+
+
+    /*  second section cards */
+
+
+
+
+
+
+
+
+
+    /* 3rd section  */
+
+    /* Custom Styles to match the UI */
+    .choose-us-section {
+        padding: 80px 0;
+        /* Light blue/white gradient background matching the image */
+        /* background: linear-gradient(135deg, #bbf2ff 0%, #ffffff 50%, #eaeaea 100%); */
+        background: linear-gradient(135deg, #bbf2ff 0%, #ffffff 70%, #eaeaea 100%);
+    }
+
+    .choose-us-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #317ac3;
+        /* Darker text */
+    }
+
+    .choose-us-subtitle {
+        font-size: 1rem;
+        color: #6c757d;
+        margin-top: 10px;
+        margin-bottom: 40px;
+    }
+
+    /* Image Grid Styling */
+    .image-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        /* Spacing between images */
+    }
+
+    .image-grid img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+        /* Slightly rounded corners */
+    }
+
+    /* Feature Card Styling */
+    .feature-item {
+        display: flex;
+        padding-top: 160px;
+        margin-left: 40px;
+        /* margin-bottom: 40px; */
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+
+    .feature-number {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #007bff;
+        /* Primary blue color */
+        /* Outline style for the number */
+        border: 2px solid #007bff;
+        border-radius: 5px;
+        padding: 5px 12px;
+        line-height: 1;
+    }
+
+    /* Adjusted Feature Number to match the specific UI style */
+    .feature-number-box {
+        position: relative;
+        /* Use a small rounded box with a blue outline/text */
+    }
+
+    .feature-number {
+        font-size: 1rem;
+        font-weight: 700;
+        color: #0b56a6;
+        border: 1px solid #06223f;
+        border-radius: 5px;
+        padding: 5px 12px;
+        /* line-height: 1; */
+        /* Background white for contrast */
+        background-color: white;
+        z-index: 2;
+        position: relative;
+    }
+
+
+    .feature-content h4 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #2b3d4f;
+        margin-bottom: 5px;
+    }
+
+    .feature-content p {
+        font-size: 0.95rem;
+        color: #6c757d;
+        line-height: 1.6;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 991.98px) {
+        .image-grid-column {
+            margin-bottom: 40px;
+            /* Add spacing below image grid on smaller screens */
+        }
+    }
+
+    @media (max-width: 400px) {
+        .feature-item {
+            padding-top: 0px;
+            /* Add spacing below image grid on smaller screens */
+        }
+    }
+
+
+    /* work process */
+
+    /* Work Process Section Container */
+
+
+    .process-section-wrapper {
+        padding: 80px 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        /* Background Gradient: Matches the light blue/green/white fade in the image */
+        /* background: linear-gradient(135deg, #e0f2f1 0%, #b0edef 50%, #f0f8ff 100%); */
+    }
+
+    /* Inner Content Grid */
+    .process-content-grid {
+        display: grid;
+        grid-template-columns: 1fr 3fr;
+        /* Left section 1 part, Cards 3 parts */
+        gap: 40px;
+        max-width: 1200px;
+        width: 100%;
+    }
+
+    /* Left Side (Text and Button) */
+    .process-text-column {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        /* Vertically center content */
+        padding-right: 20px;
+    }
+
+    .process-title-heading {
+        font-size: 50px;
+        font-weight: 800;
+        color: #0b4482;
+        /* Dark Purple */
+        line-height: 1.1;
+        margin: 0 0 20px 0;
+    }
+
+    .process-description-text {
+        font-size: 16px;
+        color: #4a4a4a;
+        line-height: 1.6;
+        margin-bottom: 30px;
+    }
+
+    .process-action-button {
+        padding: 15px 30px;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: 600;
+        cursor: pointer;
+        width: fit-content;
+        /* Button Gradient: Bright Red/Orange fade */
+        background: linear-gradient(90deg, #00A389 20%, #6e79f6 100%);
+        color: white;
+        box-shadow: 0 4px 10px #0b56a6;
+        transition: transform 0.2s;
+    }
+
+    .process-action-button:hover {
+
+        border: 1px solid;
+        background-color: var(--btn-hover-bg);
+        /* Uses variable for hover bg */
+        box-shadow: inset 0 0 20px var(--btn-shadow-inner), 0 0 20px var(--btn-shadow-outer);
+        outline-color: rgba(255, 255, 255, 0);
+        /* Transparent on hover (works on both) */
+        outline-offset: 15px;
+        text-shadow: 1px 1px 2px var(--btn-text-shadow);
+    }
+
+
+    /* Right Side (Cards) */
+    .process-cards-container {
+        display: flex;
+        /* gap: 20px; */
+        overflow-x: auto;
+        /* Allows horizontal scrolling if cards overflow */
+        /* padding-bottom: 10px;  */
+        /* Space for scrollbar */
+    }
+
+    /* Individual Card */
+    .process-card-item {
+        min-width: 250px;
+        /* Fixed width for the cards */
+        height: 450px;
+        /* Fixed height for the cards */
+        /* border-radius: 12px; */
+        overflow: hidden;
+        position: relative;
+        flex-shrink: 0;
+        /* Prevents cards from shrinking too much */
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .process-card-image {
+        width: 100%;
+        height: 100%;
+        /* Key fix: ensures the image fills the entire space
+       without distortion, cropping any excess part. */
+        object-fit: cover;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .process-card-item:hover .process-card-image {
+        transform: scale(1.03);
+    }
+
+    .process-card-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 20px;
+        color: white;
+        /* Subtle dark gradient at the bottom */
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 100%);
+    }
+
+    .process-card-title {
+        font-size: 20px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    .process-card-location {
+        font-size: 14px;
+        font-weight: 400;
+        opacity: 0.8;
+        margin-top: 5px;
+    }
+
+    /* --- Responsive Design --- */
+    @media (max-width: 1024px) {
+        .process-section-wrapper {
+            padding: 60px 20px;
+        }
+
+        .process-content-grid {
+            grid-template-columns: 1fr;
+            /* Stack into a single column */
+            gap: 40px;
+        }
+
+        .process-text-column {
+            text-align: center;
+            padding-right: 0;
+        }
+
+        .process-title-heading {
+            font-size: 45px;
+        }
+
+        .process-action-button {
+            margin: 0 auto;
+            /* Center button when stacked */
+        }
+
+        .process-cards-container {
+            justify-content: flex-start;
+            /* Align cards to the start when scrolling is necessary */
+            overflow-x: scroll;
+            /* Force scrollable on smaller screens */
+            -webkit-overflow-scrolling: touch;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .process-title-heading {
+            font-size: 38px;
+        }
+
+        .process-card-item {
+            min-width: 200px;
+            height: 350px;
+        }
+    }
+
+
+    /*  text page  */
+
+    /* --- General Styling (Matching the light purple/blue background from the image) --- */
+    :root {
+        --quote-bg: #f7f0ff;
+        /* Very Light Lavender/Purple */
+        --quote-text: #410065;
+        /* Deep Purple/Indigo for Headline */
+        --quote-subtext: #7f5c9c;
+        /* Muted Purple for body text */
+        --accent-blue: #007bff;
+        /* Bootstrap Blue for Active Dot */
+        --dot-border: #99a2c3;
+        /* Light Muted Blue for inactive dots */
+    }
+
+    .quote-section {
+        background-color: #cbedf5;
+
+        /* background-color: var(--quote-bg); */
+        padding: 6rem 1rem;
+        /* font-family: 'Georgia', serif; */
+        /* Strong and readable font */
+    }
+
+    /* --- Main Headline/Quote Style --- */
+    .main-quote-block {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .main-quote-block h2 {
+        /* color: var(--quote-text); */
+        color: #06223f;
+        font-size: 2.2rem;
+        font-weight: 700;
+        /* line-height: 1.6; */
+        margin-bottom: 2rem;
+        position: relative;
+        /* font-family: sans-serif; */
+    }
+
+    .main-quote-block p {
+        color: var(--quote-subtext);
+        font-style: italic;
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+    }
+
+    .main-quote-block em {
+        color: var(--quote-text);
+        font-style: normal;
+        font-weight: 600;
+    }
+
+    /* --- Pagination Dots Styling (Same as image) --- */
+    .pagination-dots {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 3rem;
+        list-style: none;
+        padding: 0;
+    }
+
+    .pagination-dots li {
+        margin: 0 5px;
+    }
+
+    .pagination-dots .dot {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .pagination-dots .dot-active {
+        background-color: var(--accent-blue);
+        color: white;
+        border: 2px solid var(--accent-blue);
+    }
+
+    .pagination-dots .dot-inactive {
+        background-color: transparent;
+        color: var(--dot-border);
+        border: 2px solid var(--dot-border);
+    }
+
+    .pagination-dots .dot-inactive:hover {
+        background-color: rgba(0, 123, 255, 0.1);
+        color: var(--accent-blue);
+    }
+
+    /* --- Animation for text --- */
+    .fade-in {
+        opacity: 0;
+        transition: opacity 1s ease-out;
+    }
+
+    .fade-in.appear {
+        opacity: 1;
+    }
+
+    /* 4th section */
+
+    .review-section-container {
+        width: 100%;
+
+        /* padding: 20px; */
+        box-sizing: border-box;
+        text-align: center;
+        /* background: linear-gradient(135deg, #86c9be 0%,  30%, #ffff 50%); */
+        background: linear-gradient(135deg, #bbf2ff 0%, #ffffff 70%, #eaeaea 100%);
+
+    }
+
+    /* Header Styling */
+    .review-header-content {
+        margin-bottom: 50px;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .review-subtitle-tag {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #113c69;
+        /* Greenish-Cyan Accent */
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+    }
+
+    @media (max-width : 400px) {
+        .review-subtitle-tag {
+            font-size: 2rem;
+        }
+    }
+
+    .review-title-heading {
+        font-size: 30px;
+        font-weight: 500;
+        color: #333;
+        line-height: 1.2;
+        margin: 0;
+    }
+
+    /* Cards Layout */
+    .review-cards-wrapper {
+        display: flex;
+        justify-content: center;
+        /* Center the cards horizontally */
+        gap: 30px;
+        /* Space between cards */
+        flex-wrap: wrap;
+        /* Allows stacking on small screens */
+        margin-bottom: 40px;
+    }
+
+    /* Single Card Styling */
+    .review-single-card {
+        background-color: #06223f;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        padding: 40px;
+        text-align: left;
+        flex: 1 1 450px;
+        /* Allows cards to grow/shrink but maintain a minimum width */
+        max-width: 550px;
+        position: relative;
+    }
+
+    .review-card-top-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 20px;
+    }
+
+    .review-card-avatar {
+        width: 65px;
+        height: 65px;
+        border-radius: 12px;
+        /* Slightly rounded rectangle as in the image */
+        object-fit: cover;
+    }
+
+    .review-quote-icon {
+        font-size: 30px;
+        font-weight: 800;
+        color: #00A389;
+        /* Greenish-Cyan Accent */
+        line-height: 1;
+        background-color: #e0f8f7;
+        /* Very light tint for the background block */
+        padding: 5px 10px;
+        border-radius: 8px;
+    }
+
+    .review-card-text {
+        font-size: 16px;
+        color: #fff;
+        line-height: 1.7;
+        margin-top: 0;
+        margin-bottom: 25px;
+    }
+
+    .review-card-author-details {
+        font-size: 15px;
+        color: #fff;
+    }
+
+    .review-author-name {
+        font-weight: bold;
+        color: #fff;
+    }
+
+    /* Navigation Arrows */
+    .review-navigation-controls {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .review-nav-arrow {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        font-size: 20px;
+        background-color: transparent;
+        cursor: pointer;
+        transition: all 0.2s ease-in-out;
+        box-shadow: 0 0 0 1px #ccc inset;
+        /* Simulating the border inside */
+    }
+
+    .inactive-arrow {
+        border: none;
+        color: #999;
+    }
+
+    .active-arrow {
+        border: none;
+        background-color: #06223f;
+        /* Greenish-Cyan Accent */
+        color: #fff;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+        .review-title-heading {
+            font-size: 32px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .review-single-card {
+            flex: 1 1 90%;
+            /* Stack cards on smaller screens */
+            max-width: 90%;
+            padding: 30px;
+        }
+    }
+
+
+
+    /* growth section */
+
+    .growth-section {
+        width: 100%;
+        /* height: 100vh; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background-color: white;
+        padding: 50px 20px;
+    }
+
+    .growth-section h4 {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: #0b4482;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .growth-section h1 {
+        font-size: 3rem;
+        font-weight: bold;
+        margin: 10px 0;
+        color: #0b4482;
+    }
+
+    .growth-section p {
+        font-size: 1.1rem;
+        color: gray;
+        margin-bottom: 40px;
+    }
+
+    .growth-boxes {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        width: 100%;
+        max-width: 1200px;
+    }
+
+    .growth-box {
+        flex: 1;
+        min-width: 23%;
+        max-width: 24%;
+        background: rgb(254, 254, 254);
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+    }
+
+    .growth-box i {
+        font-size: 2rem;
+        color: #0b4482;
+        margin-bottom: 10px;
+    }
+
+    .growth-box h2 {
+        font-size: 3rem;
+        font-weight: bold;
+        margin: 10px 0;
+        color: black;
+    }
+
+    .growth-box p {
+        font-size: 1.3rem;
+        color: rgb(49, 47, 47);
+    }
+
+    @media (max-width: 992px) {
+        .growth-boxes {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .growth-box {
+            max-width: 90%;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .growth-section h1 {
+            font-size: 2rem;
+        }
+
+        .growth-box {
+            max-width: 100%;
+        }
+    }
+
+    /* FQs section */
+
+
+
+    .faq-container {
+        /* max-width: 1100px; */
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100vh;
+        padding: 20px;
+        background: linear-gradient(135deg, #bbf2ff 0%, #ffffff 70%, #eaeaea 100%);
+    }
+
+    .faq-left {
+        width: 40%;
+        color: black;
+        margin-left: 4rem;
+    }
+
+    .faq-right {
+        width: 55%;
+        color: black;
+        margin-right: 2rem;
+    }
+
+    .faq-item {
+        border-bottom: 1px solid #ccc;
+        padding: 15px 0;
+        cursor: pointer;
+    }
+
+    .faq-answer {
+        display: none;
+        margin-top: 10px;
+        color: #000000;
+    }
+
+    .faq-question {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .icon {
+        font-size: 22px;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .btn-custom {
+        background-color: #045888;
+        border: none;
+        color: white;
+        padding: 12px 20px;
+        font-size: 18px;
+        font-weight: bold;
+        text-transform: uppercase;
+        border-radius: 5px;
+        display: inline-block;
+        margin-top: 20px;
+    }
+
+    .btn-custom:hover {
+        background-color: #045888;
+        color: white;
+    }
+
+    @media (max-width: 768px) {
+        .faq-container {
+            flex-direction: column;
+            text-align: center;
+            margin-bottom: 90px;
+        }
+
+        .faq-left,
+        .faq-right {
+            width: 100%;
+            margin: 0;
+        }
+
+        .faq-left h1 h2 {
+            font-size: 20px;
+        }
+    }
+
+    /* Footer section */
+
+
+    .footer {
+        /* allow footer to grow with content instead of fixed 400px inline style */
+        height: auto !important;
+        min-height: 180px;
+        /* padding: 40px 0 !important; */
+        box-sizing: border-box;
+    }
+
+    .footer .content {
+        /* prefer flex layout, but allow inline/grid fallbacks to be overridden */
+        display: flex !important;
+        flex-direction: column;
+        gap: 1rem;
+        padding: 2rem !important;
+        background: #bbf2ff;
+    }
+
+    .footer-flex-areas {
+        display: flex !important;
+        flex-direction: row;
+        gap: 1rem;
+        width: 100%;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+    .footer-flex-areas .footer-col {
+        flex: 1 1 260px;
+        min-width: 220px;
+    }
+
+    /* Stack columns on narrower screens so nothing overflows */
+    @media (max-width: 900px) {
+        .footer-flex-areas {
+            flex-direction: column !important;
+        }
+
+        .footer .content {
+            padding: 1.5rem !important;
+        }
+    }
+
+    body {
+
+        /* display: grid; */
+
+        /* grid-template-rows: 1fr 10rem auto;
+
+                grid-template-areas: "main" "." "footer"; */
+
+        overflow-x: hidden;
+
+        background: #F5F7FA;
+
+        box-sizing: border-box;
+
+        min-height: 100vh;
+
+        /* font-family: 'Open Sans', sans-serif; */
+
+        .footer {
+
+            z-index: 1;
+
+            --footer-background: #eafbfb;
+
+            /* width: 100vw; */
+
+            left: 0;
+
+            right: 0;
+
+            display: grid;
+
+            position: relative;
+
+            grid-area: footer;
+
+            min-height: 12rem;
+
+            .bubbles {
+
+                width: 100%;
+
+                position: absolute;
+
+                top: 0;
+
+                left: 0;
+
+                right: 0;
+
+                height: 1rem;
+
+                /* background: #353f4f; */
+                background: #b0e0e0;
+
+                filter: url("#blob");
+
+                .bubble {
+
+                    position: absolute;
+
+                    left: var(--position, 50%);
+
+                    /* background: #353f4f; */
+                    background: #bbf2ff;
+                    /* #C8E9E9 */
+
+                    border-radius: 100%;
+
+                    animation: bubble-size var(--time, 4s) ease-in infinite var(--delay, 0s),
+
+                        bubble-move var(--time, 4s) ease-in infinite var(--delay, 0s);
+
+                    transform: translate(-50%, 100%);
+
+                }
+
+            }
+
+            .content {
+
+                z-index: 2;
+
+                display: grid;
+
+                grid-template-columns: 1fr auto;
+
+                /* grid-gap: 4rem; */
+
+                padding: 2rem;
+
+                /* background: #353f4f; */
+                background: #bbf2ff;
+
+                a,
+                p {
+
+                    color: black;
+
+                    text-decoration: none;
+
+                }
+
+                b {
+
+                    color: white;
+
+                }
+
+                p {
+
+                    margin: 0;
+
+                    font-size: .75rem;
+
+                }
+
+                >div {
+
+                    display: flex;
+
+                    flex-direction: column;
+
+                    justify-content: center;
+
+                    /* >div {
+
+                    margin:0.25rem 0;
+
+                    >* {
+
+                        margin-right:.5rem;
+
+                    
+
+                    }
+
+                } */
+
+                    .image {
+
+                        align-self: center;
+
+                        width: 5.3rem;
+
+                        height: 2rem;
+
+                        /* margin:0.25rem 0; */
+
+                        background-size: cover;
+
+                        background-position: center;
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    }
+
+
+
+    @keyframes bubble-size {
+
+        0%,
+        75% {
+
+            width: var(--size, 4rem);
+
+            height: var(--size, 4rem);
+
+        }
+
+        100% {
+
+            width: 0rem;
+
+            height: 0rem;
+
+        }
+
+    }
+
+    @keyframes bubble-move {
+
+        0% {
+
+            bottom: -4rem;
+
+        }
+
+        100% {
+
+            bottom: var(--distance, 10rem);
+
+        }
+
+    }
+</style>
+
+<body>
+    <nav class="custom-navbar" style="width: 100%;">
+        <div class="nav-container" style="width: 100%; position: relative;">
+            <a href="index.html" class="nav-logo"><img src="img/logo/NLC logo.webp" alt="NLC Logo"
+                    style="height:36px;vertical-align:middle;"></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <button class="nav-close" id="navClose" aria-label="Close menu">×</button>
+                <a href="index.html" class="nav-link ">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="service.html" class="nav-link">Services</a>
+                <a href="project.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="company-service-section">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="img/video.webm" type="video/webm">
+        </video>
+        <div class="company-service-heading-group">
+            <h1 class="company-main-title">
+                <span class="first-char-manipulation" style="color: white;">Our Company <br>Service!</span>
+            </h1>
+        </div>
+        <p class="company-service-description" style="color: white;">
+            We offer a comprehensive suite of creative and digital services designed to help your brand stand out and
+            grow in today’s competitive landscape. Whether you’re a startup or an established business, our dedicated
+            team brings innovation and expertise to every project.
+        </p>
+    </section>
+
+    <!-- services card  -->
+
+    <style>
+        .nlc-services {
+            background: linear-gradient(135deg, #f6f7fa 0%, #eaf7fb 100%);
+            padding: 60px 16px;
+            text-align: center;
+            font-family: 'Montserrat', Arial, sans-serif;
+        }
+
+        .nlc-services-title {
+            font-size: 2.3rem;
+            font-weight: bold;
+            margin-bottom: 38px;
+            color: #232533;
+            letter-spacing: .02em;
+        }
+
+        .nlc-services-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 34px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .nlc-service-card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 6px 32px rgba(30, 23, 108, 0.08);
+            padding: 38px 24px 32px 24px;
+            position: relative;
+            transition: transform 0.22s, box-shadow 0.22s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            filter: drop-shadow(0 1px 6px rgba(21, 185, 163, 0.06));
+            overflow: hidden;
+        }
+
+        .nlc-service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(120deg, transparent 60%, #21bca6 14%, transparent 100%);
+            opacity: .04;
+            z-index: 0;
+        }
+
+        .nlc-icon {
+            width: 40px;
+            height: 40px;
+            margin-bottom: 19px;
+            display: inline-block;
+            z-index: 1;
+        }
+
+        .nlc-service-card h3 {
+            font-size: 1.19rem;
+            font-weight: 600;
+            margin-bottom: 13px;
+            color: #232533;
+            z-index: 1;
+        }
+
+        .nlc-service-card p {
+            font-size: 1.02rem;
+            color: #505463;
+            margin: 0 0 19px 0;
+            z-index: 1;
+        }
+
+        .nlc-cta {
+            background: #21bca6;
+            color: #fff;
+            border-radius: 8px;
+            padding: 10px 22px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 18px rgba(33, 188, 166, 0.09);
+            transition: background .19s, box-shadow .19s;
+            margin-top: 8px;
+            z-index: 1;
+            font-size: 1rem;
+        }
+
+        .nlc-cta:hover {
+            background: #18445d;
+            box-shadow: 0 6px 32px rgba(33, 188, 166, 0.15);
+        }
+
+        .nlc-service-card:hover {
+            transform: translateY(-7px) scale(1.04);
+            box-shadow: 0 12px 42px rgba(36, 191, 168, 0.14);
+        }
+
+        /* Optional: Card scroll/fade animation (CSS only) */
+        @media (max-width: 768px) {
+            .nlc-services-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+
+    <section class="nlc-services">
+        <h2 class="nlc-services-title">Our Services</h2>
+        <div class="nlc-services-list">
+
+            <div class="nlc-service-card">
+                <!-- Brand Identity Icon (Stylized SVG) -->
+                <span class="nlc-icon">
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                        <circle cx="24" cy="24" r="20" fill="#52cdfa" />
+                        <path
+                            d="M16 24c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8-8-3.6-8-8zm11.5-5.4a3.9 3.9 0 10-5.5 5.4c1.6 1.2 2.7.7 5.5-1.5z"
+                            fill="#fff" />
+                    </svg>
+                </span>
+                <h3>Brand Identity & Logo Design</h3>
+                <p>We craft visual stories and brand ecosystems—logos, color palettes, typography, and style guides—so
+                    every touchpoint becomes a brand ambassador that builds loyalty and drives conversion.</p>
+                <!-- <a href="#brand-identity" class="nlc-cta">Learn More</a> -->
+            </div>
+
+            <div class="nlc-service-card">
+                <!-- Event Icon (SVG Stylized Microphone) -->
+                <span class="nlc-icon">
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                        <rect x="16" y="10" width="16" height="24" rx="8" fill="#ffd54f" />
+                        <rect x="22" y="34" width="4" height="8" fill="#ffb300" />
+                        <rect x="18" y="42" width="12" height="2" rx="1" fill="#473b30" />
+                    </svg>
+                </span>
+                <h3>Event Management & Corporate Meets</h3>
+                <p>From power meetings to viral launches, we architect memorable experiences—offline and virtual—turning
+                    every event into a strategic brand moment that amplifies your impact.</p>
+                <!-- <a href="#event-management" class="nlc-cta">View Details</a> -->
+            </div>
+
+            <div class="nlc-service-card">
+                <!-- AV Production Icon (SVG Camera) -->
+                <span class="nlc-icon">
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                        <rect x="8" y="16" width="32" height="20" rx="4" fill="#7b61ff" />
+                        <circle cx="24" cy="26" r="6" fill="#fff" />
+                        <rect x="18" y="13" width="12" height="3" rx="1.5" fill="#463181" />
+                    </svg>
+                </span>
+                <h3>Audio/Video Production</h3>
+                <p>From viral social videos to cinematic films and engaging training content—we turn your ideas into
+                    binge-worthy media that captivates, inspires, and converts viewers to fans.</p>
+                <!-- <a href="#video-production" class="nlc-cta">Watch Portfolio</a> -->
+            </div>
+
+            <div class="nlc-service-card">
+                <!-- Animation Icon (SVG 3D Cube) -->
+                <span class="nlc-icon">
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                        <rect x="12" y="12" width="24" height="24" rx="5" fill="#22cfa6" />
+                        <path d="M24 16l8 4v8l-8 4-8-4v-8z" stroke="#fff" stroke-width="2" fill="none" />
+                    </svg>
+                </span>
+                <h3>2D/3D Animation & Motion Graphics</h3>
+                <p>Complex ideas, simply explained. We create engaging animations and motion graphics that mesmerize,
+                    educate, and supercharge engagement across platforms.</p>
+                <!-- <a href="#animation" class="nlc-cta">See Animations</a> -->
+            </div>
+
+            <div class="nlc-service-card">
+                <!-- Campaign Icon (SVG Rocket) -->
+                <span class="nlc-icon">
+                    <svg width="40" height="40" viewBox="0 0 48 48">
+                        <ellipse cx="24" cy="28" rx="8" ry="15" fill="#ff646e" />
+                        <path d="M24 12V36" stroke="#fff" stroke-width="2" />
+                        <circle cx="24" cy="14" r="2" fill="#fff" />
+                    </svg>
+                </span>
+                <h3>Campaign Management & Promotions</h3>
+                <p>We blend data-drive precision with creative energy, orchestrating multi-channel campaigns that turn
+                    browsers into buyers and build viral brand moments.</p>
+                <!-- <a href="#campaigns" class="nlc-cta">Start Campaign</a> -->
+            </div>
+
+            <div class="nlc-service-card">
+                <!-- Workshop Icon (SVG Trophy) -->
+                <span class="nlc-icon">
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                        <path d="M16 36h16l-3 6h-10zM16 24a8 8 0 0 1 16 0c0 4.4-3.6 8-8 8s-8-3.6-8-8z" fill="#ffb329" />
+                        <circle cx="24" cy="18" r="6" fill="#fff" />
+                    </svg>
+                </span>
+                <h3>Workshops, Camps & Conclaves</h3>
+                <p>Ignite innovation and forge lasting relationships with workshops and conclaves that educate, engage,
+                    and establish your authority in the industry.</p>
+                <!-- <a href="#workshops" class="nlc-cta">Join Events</a> -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- why use us  -->
+
+    <section class="choose-us-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 col-md-12">
+                    <h2 class="choose-us-title" style="color: #113c69; font-size: 3rem;">Why Choose Us</h2>
+                    <p class="choose-us-subtitle" style="color: rgb(49, 46, 46);">
+                        We combine expert care, advanced technology, and personalized solutions to deliver the best
+                        experience for every client. Trusted by our community, we are dedicated to providing
+                        compassionate, ethical, and reliable service you can count on.
+                    </p>
+
+                    <div class="image-grid-column">
+                        <div class="image-grid">
+                            <img src="img/elegant-manager-with-colleagues-background.jpg" alt="Product Image 1">
+                            <img src="img/happy-businessmen-looking-future.jpg" alt="Product Image 2">
+                            <img src="img/joyful-executive-with-workmates-background.jpg" alt="Product Image 3">
+                            <img src="img/three-smiling-business-people-drawing-graph.jpg" alt="Model Image">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7 col-md-12">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="feature-item">
+                                <div class="feature-number-box">
+                                    <span class="feature-number">01</span>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Expert Team</h4>
+                                    <p>Our skilled professionals combine years of experience with genuine compassion,
+                                        ensuring every client receives the best care and support.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <div class="feature-number-box">
+                                    <span class="feature-number">03</span>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Client Focus</h4>
+                                    <p>Your needs matter—our services are tailored just for you, providing guidance and
+                                        treatment that fit your unique health journey.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="feature-item">
+                                <div class="feature-number-box">
+                                    <span class="feature-number">02</span>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Proven Result</h4>
+                                    <p>We build brands that get noticed and drive growth. Our successful projects show
+                                        real impact with increased engagement, loyal clients, and lasting results.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <div class="feature-number-box">
+                                    <span class="feature-number">04</span>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Environmentally</h4>
+                                    <p>We are committed to reducing our carbon footprint. Our packaging is eco-friendly,
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="process-section-wrapper">
+        <div class="process-content-grid">
+
+            <div class="process-text-column">
+                <h1 class="process-title-heading">Our Work Process</h1>
+                <p class="process-description-text">
+                    We follow four key steps to deliver creative, effective solutions.
+                </p>
+                <!-- <button class="process-action-button" onclick="window.location.href='contact.html';">Start
+                    Project</button> -->
+
+            </div>
+
+            <div class="process-cards-container">
+
+                <div class="process-card-item">
+                    <img src="img/high-angle-man-working-travel-agency.webp" alt="Plan and Discover"
+                        class="process-card-image">
+                    <div class="process-card-overlay">
+                        <h3 class="process-card-title">1. Discover</h3>
+                        <p class="process-card-location">STRATEGY</p>
+                    </div>
+                </div>
+
+                <div class="process-card-item">
+                    <img src="img/colleagues-standing-together-medium-shot.webp" alt="Design and Prototype"
+                        class="process-card-image">
+                    <div class="process-card-overlay">
+                        <h3 class="process-card-title">2. Design</h3>
+                        <p class="process-card-location">CREATION</p>
+                    </div>
+                </div>
+
+                <div class="process-card-item">
+                    <img src="img/artist-drawing-graphic-tablet-with-color-swatches-office-architectural-drawing-with-work-tools-accessories - Copy.webp"
+                        alt="Develop and Launch" class="process-card-image">
+                    <div class="process-card-overlay">
+                        <h3 class="process-card-title">3. Develop</h3>
+                        <p class="process-card-location">EXECUTION</p>
+                    </div>
+                </div>
+
+                <div class="process-card-item">
+                    <img src="img/young-person-intership.webp" alt="Review and Maintain" class="process-card-image">
+                    <div class="process-card-overlay">
+                        <h3 class="process-card-title">4. Maintain</h3>
+                        <p class="process-card-location">GROWTH</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- 
+    <section class="review-section-container">
+        <header class="review-header-content">
+            <h1 class="review-subtitle-tag">The Best Reviews</h1>
+            <h2 class="review-title-heading">Accusantium doloremque laudan aperiam, eaque ipsa quae ab illo inventore
+            </h2>
+        </header>
+
+        <div class="review-cards-wrapper">
+            <div class="review-single-card">
+                <div class="review-card-top-row">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxMMj5Z2OgJb-swgdQIM6lwRW2uAAmghNCaw&s"
+                        alt="Reviewer Profile" class="review-card-avatar">
+                    <span class="review-quote-icon">''</span>
+                </div>
+                <p class="review-card-text">
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                    consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                    nulla pariatur.
+                </p>
+                <div class="review-card-author-details">
+                    <span class="review-author-name">John Doe</span> - <span class="review-author-title">Director, XYZ
+                        Company</span>
+                </div>
+            </div>
+
+            <div class="review-single-card">
+                <div class="review-card-top-row">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS7AiWKSLuNFQqtHEKxq6OgdTQYctWcUXR4g&s"
+                        alt="Reviewer Profile" class="review-card-avatar">
+                    <span class="review-quote-icon">''</span>
+                </div>
+                <p class="review-card-text">
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                    consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                    nulla pariatur.
+                </p>
+                <div class="review-card-author-details">
+                    <span class="review-author-name">John Doe</span> - <span class="review-author-title">Director, XYZ
+                        Company</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="review-navigation-controls">
+            <button class="review-nav-arrow inactive-arrow">&larr;</button>
+            <button class="review-nav-arrow active-arrow">&rarr;</button>
+        </div>
+    </section> -->
+
+    <!-- <div class="growth-section">
+        <h4>Experts growth</h4>
+        <h1>Our Company Growth</h1>
+        <p>We have grown strength over the past 5 years.</p>
+
+        <div class="growth-boxes">
+            
+            <div class="growth-box">
+                <i class="fas fa-heart"></i>
+                <h2 id="count1">0</h2>
+                <p>Satisfied Customers</p>
+            </div>
+
+            
+            <div class="growth-box">
+                <i class="fas fa-clock"></i>
+                <h2 id="count2">0</h2>
+                <p>Years in Business</p>
+            </div>
+
+            
+            <div class="growth-box">
+                <i class="fas fa-handshake"></i>
+                <h2 id="count3">0</h2>
+                <p>Complete Projects</p>
+            </div>
+
+            
+            <div class="growth-box">
+                <i class="fas fa-code"></i>
+                <h2 id="count4">0</h2>
+                <p>In-House Talents</p>
+            </div>
+        </div>
+    </div> -->
+
+
+
+
+    <div class="container-fluid fadeIn" data-wow-delay="0.2s"
+        style="margin: 0 !important; padding: 0 !important; background-color: #b0e0e0 ! important;">
+        <style>
+
+        </style>
+
+        <div class="footer" style="height: 400px; background-color:#b0e0e0 !important ;">
+            <style>
+
+            </style>
+            <div class="bubbles">
+                <div class="bubble"
+                    style="--size:3.1753711948673926rem; --distance:7.752102673918839rem; --position:31.0342353609375%; --time:2.1739557289793945s; --delay:-3.9551531671129827s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.142005154984471rem; --distance:7.53032258644902rem; --position:18.094770325528728%; --time:3.3562965335605988s; --delay:-3.863311878074947s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.992209547391292rem; --distance:8.689982455034903rem; --position:88.19551880955558%; --time:2.499132226393001s; --delay:-3.2369066414726997s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.4796214085302317rem; --distance:8.226172593604756rem; --position:40.39150830121382%; --time:3.6645727630610803s; --delay:-3.8348997444207926s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.51410966956215rem; --distance:7.146740204411074rem; --position:21.562410143840776%; --time:2.952139628508517s; --delay:-2.6145470241591613s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.0228124670908807rem; --distance:9.804191463941631rem; --position:58.82454443728119%; --time:3.1519970787151053s; --delay:-2.4912071760145484s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.5344367318258305rem; --distance:6.178936287005203rem; --position:45.22567811450768%; --time:3.6752115879110088s; --delay:-2.837480017668043s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.042867779512336rem; --distance:8.531963965907085rem; --position:88.3922526108429%; --time:2.977606064119228s; --delay:-2.2113859052395615s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.8850142332422264rem; --distance:6.675224797074862rem; --position:7.583545015432648%; --time:2.660522076257762s; --delay:-2.6290774580821803s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.1936134256705895rem; --distance:7.874116381750303rem; --position:71.28600172330042%; --time:2.4615602469287006s; --delay:-2.3707014675559304s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.203630613970751rem; --distance:8.250669454120134rem; --position:72.48238626145653%; --time:3.675903546494692s; --delay:-3.0957956151894406s;">
+                </div>
+                <div class="bubble hide"
+                    style="--size:2.668824881382011rem; --distance:9.031939693771129rem; --position:95.41381724201878%; --time:3.8914229512512093s; --delay:-2.1494677146376984s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.445188398053695rem; --distance:6.0689488858168446rem; --position:88.04730835769956%; --time:2.4464502090391433s; --delay:-3.190431231454097s;">
+                </div>
+                <!-- hide this start -->
+                <div class="bubble hide"
+                    style="--size:3.454608910464806rem; --distance:8.85800430843424rem; --position:104.23134200080523%; --time:3.070810736913488s; --delay:-3.1284606227091247s;">
+                </div>
+                <!-- hide this end -->
+                <div class="bubble"
+                    style="--size:3.923511688567774rem; --distance:7.956701558675193rem; --position:81.33710370802591%; --time:3.864808167705076s; --delay:-3.4999627113677296s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.806458114128094rem; --distance:9.33389467293281rem; --position:12.374610460504861%; --time:2.8003407970539125s; --delay:-3.2562351066827073s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.028259887263603rem; --distance:9.419814578936894rem; --position:50.412035523050335%; --time:2.735940937040986s; --delay:-3.6844880668033233s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.238280427770588rem; --distance:7.3759046805529485rem; --position:10.261599737302303%; --time:3.5777813666455707s; --delay:-3.1424862074659634s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.971862863715958rem; --distance:6.653888594059173rem; --position:81.33474091669804%; --time:3.770242217589272s; --delay:-3.961746649239808s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.923533861692209rem; --distance:7.19303955949308rem; --position:1.867587491859803%; --time:3.9232186577771886s; --delay:-2.0969483756894522s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.682713542054543rem; --distance:6.592628363903418rem; --position:37.796139081365276%; --time:3.2842254360072363s; --delay:-2.465329166937674s;">
+                </div>
+                <div class="bubble hide"
+                    style="--size:5.73236915691783rem; --distance:9.390201117214973rem; --position:91.977547721469%; --time:2.026615196956404s; --delay:-3.6047831025814063s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.2214401963709802rem; --distance:6.839666349761886rem; --position:7.853490892789283%; --time:2.628369443331557s; --delay:-3.643029600183202s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.760387276377899rem; --distance:7.863918583249984rem; --position:15.976553108114906%; --time:2.6992078115163767s; --delay:-3.5762969557362583s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.6651797185893678rem; --distance:8.01340062087943rem; --position:44.49269603679188%; --time:2.4654528576897263s; --delay:-2.8118436777420848s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.790297834068744rem; --distance:8.365554813494143rem; --position:69.18293196092297%; --time:2.086230085028038s; --delay:-2.323705329335087s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.772262012659436rem; --distance:9.674004173147264rem; --position:38.703820108493645%; --time:2.8405349003221545s; --delay:-3.088069324754673s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.940043980216634rem; --distance:7.130461810543771rem; --position:80.85766073276146%; --time:2.9853086337380224s; --delay:-2.9850215653324033s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.701902838611251rem; --distance:7.789005340091054rem; --position:78.46883742694243%; --time:3.760988549643769s; --delay:-3.928791960510631s;">
+                </div>
+                <div class="bubble hide"
+                    style="--size:2.4163761384504285rem; --distance:8.061700075325383rem; --position:97.55854982758044%; --time:2.306212256130041s; --delay:-2.2164578010995952s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.817054526528079rem; --distance:8.6696319675933rem; --position:60.281612762904004%; --time:3.4465788641235897s; --delay:-2.571669913743045s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.244092106079099rem; --distance:7.563667242648594rem; --position:5.047928235643157%; --time:3.4586564989448414s; --delay:-3.122022899134129s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.752700218982366rem; --distance:8.116810785225535rem; --position:21.227122777943286%; --time:3.5785475824884925s; --delay:-3.8150346571020743s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.5629996179407115rem; --distance:6.678400589515545rem; --position:67.24208168612063%; --time:2.193613912453546s; --delay:-2.492690697286755s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.5068383359481388rem; --distance:7.309789323625813rem; --position:13.607684160653164%; --time:3.710440786970326s; --delay:-3.784869452790264s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.002586839163026rem; --distance:8.604312663795291rem; --position:61.59424525392626%; --time:2.433765660807934s; --delay:-3.6795839029466273s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.674185772168712rem; --distance:8.85238434994378rem; --position:-4.958571165009591%; --time:3.9901936726352067s; --delay:-3.21155509883203s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.3155762880979376rem; --distance:6.367033765384989rem; --position:84.72461711543971%; --time:3.577444805082982s; --delay:-2.088918702997961s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.155634543840674rem; --distance:9.708106249145402rem; --position:84.10553621032021%; --time:3.0851763867902933s; --delay:-3.1836397221553816s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.22285608043439rem; --distance:9.417931682415198rem; --position:21.800865032777736%; --time:3.760302072106997s; --delay:-3.0378776451966703s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.2053786081698386rem; --distance:6.187011126504147rem; --position:80.64605660998133%; --time:3.5918042042035476s; --delay:-3.899274063977959s;">
+                </div>
+                <div class="bubble hide"
+                    style="--size:5.243751986439103rem; --distance:9.041047092776978rem; --position:91.50790597264213%; --time:3.798624936492651s; --delay:-2.5213459172356023s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.193019585393742rem; --distance:8.756426927692342rem; --position:64.78245205064101%; --time:2.735643696184673s; --delay:-2.910173066711593s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.697989713421287rem; --distance:8.378335118509103rem; --position:67.70699354939546%; --time:3.0286850208969787s; --delay:-3.8290321235685765s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.687719474938789rem; --distance:8.48544566531043rem; --position:19.13667438404925%; --time:2.260004168820973s; --delay:-2.7741619297169153s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.021278387029633rem; --distance:7.643803737119734rem; --position:15.061402671536793%; --time:3.531108502761787s; --delay:-3.0498379274868803s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.984928240209946rem; --distance:9.678582701872873rem; --position:33.75361903389924%; --time:3.8218088973518105s; --delay:-3.128476652724413s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.955944546374055rem; --distance:6.806180415266603rem; --position:67.37696876064638%; --time:3.314993191253674s; --delay:-3.16594447671731s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.398778507322776rem; --distance:9.326945946237785rem; --position:-1.2892144930231586%; --time:3.4148815659165135s; --delay:-2.1387292560892908s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.7128215008832495rem; --distance:8.735895669608322rem; --position:88.2515221026739%; --time:2.4134355214997947s; --delay:-2.3804323350652288s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.1099602045788286rem; --distance:8.311145730916088rem; --position:67.67687130445044%; --time:2.1179328466030265s; --delay:-3.214098272249031s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.086995992685037rem; --distance:8.880091858371273rem; --position:22.124689071049588%; --time:2.634479483843582s; --delay:-2.940930148960136s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.3273355918208196rem; --distance:7.649594435596215rem; --position:52.43794314949939%; --time:3.7318060859876656s; --delay:-2.316165552007444s;">
+                </div>
+                <div class="bubble hide"
+                    style="--size:2.9032815920430144rem; --distance:8.561003063457541rem; --position:96.75269831199223%; --time:2.1720157251164136s; --delay:-3.301942434556707s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.5441645727359825rem; --distance:8.459403680776845rem; --position:27.633901532164522%; --time:2.3577902273684037s; --delay:-3.052635163542423s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.303817495712944rem; --distance:8.628041263647678rem; --position:62.27457399464015%; --time:3.4900797699658783s; --delay:-2.068080226529953s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.541940369900002rem; --distance:9.166810096623905rem; --position:77.81244277911934%; --time:2.4347406008262285s; --delay:-2.582651314833517s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.673978965871445rem; --distance:8.188114132238038rem; --position:83.73299186252642%; --time:3.721670537096049s; --delay:-2.0952329923698376s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.854180050589149rem; --distance:9.920188070263835rem; --position:27.20156942600964%; --time:2.3169671525519338s; --delay:-2.8927760274571046s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.298091787436531rem; --distance:9.273437112876234rem; --position:75.7077249647417%; --time:2.341021836783972s; --delay:-2.899406644912723s;">
+                </div>
+                <!-- hide this start -->
+                <div class="bubble hide"
+                    style="--size:2.59541630490446rem; --distance:9.835600675075424rem; --position:99.36828665786044%; --time:3.2463094220504978s; --delay:-3.9350339423860534s;">
+                </div>
+                <!-- hide this end -->
+                <div class="bubble"
+                    style="--size:3.6949019512490544rem; --distance:7.014335563849428rem; --position:42.89354552917609%; --time:2.945063672417892s; --delay:-2.0866184500904663s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.939266592244194rem; --distance:8.611907512207953rem; --position:-3.7987803019545363%; --time:2.433148282186746s; --delay:-3.1662677833322235s;">
+                </div>
+                <div class="bubble hide"
+                    style="--size:2.9615858191676345rem; --distance:6.829033191871791rem; --position:95.74655860859059%; --time:2.6757007921301637s; --delay:-2.1092385518730286s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.748290278752715rem; --distance:7.135364254366446rem; --position:63.5086544347042%; --time:2.3598020019287147s; --delay:-2.658694719130089s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.8442226878425343rem; --distance:7.347095587067204rem; --position:43.94762011441268%; --time:2.1591706755695816s; --delay:-3.0238082173517755s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.833985034753621rem; --distance:9.760575118172504rem; --position:60.482797243632305%; --time:2.9514746824349753s; --delay:-3.6911535801894124s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.781975306031387rem; --distance:9.067563381385131rem; --position:52.017673776054956%; --time:3.2393526716763477s; --delay:-3.4864231686301s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.562201148095828rem; --distance:8.786291330899582rem; --position:77.85906165991545%; --time:2.088085764790456s; --delay:-3.4770213278130475s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.4295119889150323rem; --distance:8.439883459980845rem; --position:86.7478809487805%; --time:2.5023357960675714s; --delay:-2.7487883065521617s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.969465437574132rem; --distance:8.867124838151383rem; --position:81.25478276797283%; --time:3.7067765348635033s; --delay:-2.8379841982740417s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.3564825801037rem; --distance:9.194103334097298rem; --position:44.65978952597522%; --time:3.840380270440128s; --delay:-3.3885047824341052s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.5249162832262098rem; --distance:7.268319370333789rem; --position:87.16163386872185%; --time:2.2022556352453138s; --delay:-2.001541331109772s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.3613004960244073rem; --distance:8.356929067485313rem; --position:93.41146389456765%; --time:2.4127922719579624s; --delay:-2.0142740756362087s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.0230012917680753rem; --distance:8.651975469798991rem; --position:92.09525602571934%; --time:3.458708989407515s; --delay:-2.80937772695669s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.130987922291644rem; --distance:6.043662632239911rem; --position:28.215363429941767%; --time:3.143286911601027s; --delay:-3.9663327081743818s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.390552016157325rem; --distance:8.571803942019688rem; --position:77.3615201271859%; --time:3.4136552063563723s; --delay:-2.529442616371331s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.011440976620425rem; --distance:9.260921515154386rem; --position:60.072948421333464%; --time:3.986867839071168s; --delay:-3.5512747016654065s;">
+                </div>
+                <!-- hide this start -->
+                <div class="bubble hide"
+                    style="--size:2.494083001035227rem; --distance:7.402171374665288rem; --position:100.29277527138623%; --time:2.032163538661071s; --delay:-3.536974480075611s;">
+                </div>
+                <!-- hide this end -->
+                <div class="bubble"
+                    style="--size:2.1635932259200166rem; --distance:7.161111924836472rem; --position:72.84967605092606%; --time:2.2764238976066005s; --delay:-3.590578643448449s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.024834352424295rem; --distance:6.551401811222422rem; --position:38.136423277799025%; --time:3.1124002423996053s; --delay:-2.482640705797544s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.38643487379189rem; --distance:8.872973238370246rem; --position:56.68243695977539%; --time:2.68985876452228s; --delay:-2.43896625930365s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.5683318453592854rem; --distance:9.142468373187363rem; --position:76.22922116532092%; --time:3.3134286068761947s; --delay:-3.5758988527943245s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.756364378620411rem; --distance:6.610602674620461rem; --position:65.93750049642566%; --time:3.198210026479213s; --delay:-3.3715397303720485s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.1319380973134274rem; --distance:8.810581721597842rem; --position:18.74981409472136%; --time:3.367872040438829s; --delay:-3.093325156374752s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.03702802719462rem; --distance:6.649842679936225rem; --position:72.28185449166136%; --time:3.6438656525220936s; --delay:-2.7321787439617493s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.717715207934498rem; --distance:7.664686849087082rem; --position:-0.6987839031338972%; --time:3.496420114309065s; --delay:-2.2599317029127572s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.653777821170964rem; --distance:9.392659220286065rem; --position:44.32084542082379%; --time:2.6227209310605772s; --delay:-3.300065185022288s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.8384030395375532rem; --distance:9.748843305144234rem; --position:1.5834920481235182%; --time:3.8747968815967946s; --delay:-3.2630165228692625s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.749756995006389rem; --distance:6.154761567139542rem; --position:49.741809183727156%; --time:3.1533367383563466s; --delay:-3.283162184963596s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.3646374359378504rem; --distance:6.325969531582079rem; --position:13.010501648102245%; --time:3.40208162204926s; --delay:-2.723605340355471s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.5400308620290533rem; --distance:7.1515022360458rem; --position:87.97500575426326%; --time:3.0750658738304235s; --delay:-3.175863663530242s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.8482650027738403rem; --distance:9.482301350837478rem; --position:44.65983797446005%; --time:3.3032939542260262s; --delay:-3.941138786465408s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.9500839159257417rem; --distance:8.059494151673398rem; --position:79.07573265640534%; --time:3.670834203926679s; --delay:-3.1569243691673967s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.225804954245474rem; --distance:6.672602983993323rem; --position:91.98624069283527%; --time:2.0519630425681337s; --delay:-3.7487259439882608s;">
+                </div>
+                <!--hide this start  -->
+                <div class="bubble hide"
+                    style="--size:3.3121640878592427rem; --distance:9.131877072830942rem; --position:101.31313524073161%; --time:3.289174700244769s; --delay:-3.6463588483858578s;">
+                </div>
+                <!-- hide this end-->
+
+                <div class="bubble"
+                    style="--size:4.428758585423168rem; --distance:8.726037457093463rem; --position:0.1045092377242618%; --time:2.4712850095421897s; --delay:-2.2923579391566977s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.0315814525642875rem; --distance:6.302982427256716rem; --position:8.679190435271686%; --time:3.567840758823076s; --delay:-2.3452451185231653s;">
+                </div>
+                <div class="bubble hide"
+                    style="--size:3.2179640111030894rem; --distance:6.602337493207439rem; --position:96.35865631845515%; --time:3.199183542345646s; --delay:-3.537887027735446s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.7643732676292805rem; --distance:6.6010429007383244rem; --position:5.654245753648608%; --time:2.9016307125142826s; --delay:-3.0250475188651875s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.871171369431033rem; --distance:7.77807224773419rem; --position:-0.4784425620041688%; --time:2.2670055268215776s; --delay:-3.9810001451755546s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.701051330908643rem; --distance:7.882725434741289rem; --position:2.1577890793401844%; --time:3.221044529804009s; --delay:-2.069642666760497s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.387002968038378rem; --distance:6.887340383405968rem; --position:58.49891927862234%; --time:3.5498117035522267s; --delay:-3.0001706682452314s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.924736971584411rem; --distance:8.291924792382268rem; --position:42.23958604424767%; --time:3.5196400264884184s; --delay:-2.4528292627290442s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.4168896113693314rem; --distance:8.56537319620191rem; --position:44.069515223237545%; --time:3.640663237110957s; --delay:-2.2389814829000962s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.314460800436542rem; --distance:7.458747193062025rem; --position:7.2058706352406805%; --time:2.0900433759188393s; --delay:-3.117157601815243s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.798511725640248rem; --distance:8.867684741372116rem; --position:67.82369044165479%; --time:2.6603189208198263s; --delay:-2.754746345241679s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.9416666186484024rem; --distance:7.760654532245015rem; --position:10.72571812654305%; --time:2.4670621007647107s; --delay:-3.463016901243533s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.813262679619045rem; --distance:7.076633951975286rem; --position:5.297638393135738%; --time:2.085600698266381s; --delay:-3.538456642941935s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.7563589782265367rem; --distance:9.690052674483074rem; --position:9.483735754665277%; --time:3.566364532228178s; --delay:-2.426686733343901s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.003103969281602rem; --distance:8.112215134327082rem; --position:-4.8787172855222565%; --time:2.2772912123211677s; --delay:-2.5002656907258833s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.414318907910948rem; --distance:9.10113065867445rem; --position:22.410164491036628%; --time:3.4264567635428973s; --delay:-2.554624274030882s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.737822233377687rem; --distance:8.042170247929143rem; --position:8.76298258578602%; --time:3.173450995726454s; --delay:-2.635429120979076s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.836109375382275rem; --distance:9.309023482842036rem; --position:22.73257454351977%; --time:3.205185898631889s; --delay:-2.591442243651105s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.160977415238162rem; --distance:8.772288412936rem; --position:10.75822485153967%; --time:2.752753486489977s; --delay:-3.7874332966637274s;">
+                </div>
+                <div class="bubble"
+                    style="--size:4.651754940210495rem; --distance:8.272431783519215rem; --position:73.69618199685857%; --time:2.548519462811632s; --delay:-2.5610200677760155s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.5917158800061495rem; --distance:8.563084971338231rem; --position:85.34313868507168%; --time:3.520661522563093s; --delay:-3.3643819673520303s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.894230882129536rem; --distance:7.0841701384371625rem; --position:87.98317070486846%; --time:3.2336609192979644s; --delay:-2.0832813523225453s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.364371419083692rem; --distance:6.504169936736308rem; --position:-1.5743549438761284%; --time:3.0018173824323715s; --delay:-3.5382598071831226s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.8764947592744905rem; --distance:7.295517649647632rem; --position:5.432217930683281%; --time:2.8662507872212846s; --delay:-3.1070582820764736s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.34481344607975rem; --distance:6.8714797131471705rem; --position:6.210597535902869%; --time:2.9941824251438245s; --delay:-3.6721948863561025s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.764383125357835rem; --distance:7.3094790972476815rem; --position:39.28514025310718%; --time:2.8054331129196397s; --delay:-3.556332296916526s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.54392111838574rem; --distance:9.84902564375086rem; --position:81.35694440514555%; --time:3.661169031688511s; --delay:-2.5905490739381896s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.46781957666637rem; --distance:6.237070130737215rem; --position:29.13739356448059%; --time:3.1465670639765557s; --delay:-3.737322810863409s;">
+                </div>
+                <div class="bubble"
+                    style="--size:5.324468419698773rem; --distance:8.412045272026985rem; --position:33.957044920873216%; --time:3.139535502687888s; --delay:-2.665363220844713s;">
+                </div>
+                <div class="bubble"
+                    style="--size:2.6164988940728957rem; --distance:7.039331050316597rem; --position:69.44764450037405%; --time:3.0198243682353745s; --delay:-2.0056982482264063s;">
+                </div>
+                <div class="bubble"
+                    style="--size:3.693019357342969rem; --distance:6.621300360446226rem; --position:24.228257740497142%; --time:3.813547503103712s; --delay:-2.673066133635655s;">
+                </div>
+                <div class="bubble hide"
+                    style="--size:5.9894152904716815rem; --distance:8.907676256047859rem; --position:92.01212414385631%; --time:2.588002697167448s; --delay:-3.079901964170126s;">
+                </div>
+            </div>
+            <div class="content" style="padding: 70px 0 !important;">
+                <div class="footer-flex-areas"
+                    style="display: flex; flex-direction: row; gap: 1.02rem; width: 100%; padding-top: 20px;">
+                    <!-- Column 1: Logo & Description -->
+                    <div class="footer-col"
+                        style="flex:1; min-width:0; min-height: 60px; border-radius: 8px; padding: 1rem;">
+                        <div class="heading"> <img src="img/logo/NLC logo.webp" style="height: 40px;" alt="">
+                            <div class="des" style="color:#353f4f !important;">Empowering brands with creativity that
+                                drives success. From digital strategy to unique designs and impactful campaigns, we’re
+                                your trusted creative partner.</div>
+                        </div>
+                    </div>
+                    <!-- Column 2: Quick Links -->
+                    <div class="footer-col"
+                        style="flex:1; min-width:0; min-height: 60px; border-radius: 8px; padding: 1rem;">
+                        <h5 style="font-size: 1.5rem; padding-bottom: 10px;">Quick Links</h5>
+                        <ul style="list-style: none; padding: 0;">
+                            <li><a href="index.html" style="color: #353f4f !important; display: flex; "><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        style="vertical-align:middle; margin-right:6px;">
+                                        <path fill="#253f4f" d="M10 17l5-5-5-5v10z" />
+                                    </svg>Home</a></li>
+                            <li><a href="about.html" style="color: #353f4f !important; display: flex; "><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        style="vertical-align:middle; margin-right:6px;">
+                                        <path fill="#253f4f" d="M10 17l5-5-5-5v10z" />
+                                    </svg>About Us</a></li>
+                            <li><a href="service.html" style="color: #353f4f !important; display: flex; "><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        style="vertical-align:middle; margin-right:6px;">
+                                        <path fill="#253f4f" d="M10 17l5-5-5-5v10z" />
+                                    </svg>Services</a></li>
+                            <li><a href="projects.html" style="color: #353f4f !important; display: flex; "><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        style="vertical-align:middle; margin-right:6px;">
+                                        <path fill="#253f4f" d="M10 17l5-5-5-5v10z" />
+                                    </svg>Projects</a></li>
+                            <li><a href="contact.html" style="color: #353f4f !important; display: flex; "><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        style="vertical-align:middle; margin-right:6px;">
+                                        <path fill="#253f4f" d="M10 17l5-5-5-5v10z" />
+                                    </svg>Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <!-- Column 3: Privacy Policy Links -->
+                    <div class="footer-col"
+                        style="flex:1;  text-align: left; min-width:0; min-height: 60px; border-radius: 8px; padding: 1rem;">
+                        <h5 style="font-size: 1.5rem; padding-bottom: 10px;">Policies</h5>
+                        <ul style="list-style: none; padding: 0;">
+                            <li><a href="#" style="color: #353f4f !important; display: flex;"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        style="vertical-align:middle; margin-right:6px;">
+                                        <path fill="#253f4f" d="M10 17l5-5-5-5v10z" />
+                                    </svg>Privacy Policy</a></li>
+                            <li><a href="#" style="color: #353f4f !important; display: flex;"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        style="vertical-align:middle; margin-right:6px;">
+                                        <path fill="#253f4f" d="M10 17l5-5-5-5v10z" />
+                                    </svg>Terms & Conditions</a></li>
+                            <li><a href="#" style="color: #353f4f !important; display: flex;"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        style="vertical-align:middle; margin-right:6px;">
+                                        <path fill="#253f4f" d="M10 17l5-5-5-5v10z" />
+                                    </svg>Cookie Policy</a></li>
+                            <li><a href="#" style="color: #353f4f !important; display: flex;"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        style="vertical-align:middle; margin-right:6px;">
+                                        <path fill="#253f4f" d="M10 17l5-5-5-5v10z" />
+                                    </svg>Disclaimer</a></li>
+                        </ul>
+                    </div>
+                    <!-- Column 4: Contact Details -->
+                    <div class="footer-col"
+                        style="flex:1; text-align: left; min-width:0; min-height: 60px; border-radius: 8px; padding: 1rem;">
+                        <h5 style="font-size: 1.5rem; padding-bottom: 10px;">Contact Us</h5>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="color: #353f4f !important;"><i class="fas fa-envelope text-primary me-2"
+                                    style="color: #156093 !important;"></i>Email:
+                                info@nlcmedia.co.in</li>
+                            <li style="color: #353f4f !important;"><i class="fas fa-phone-alt text-primary me-2"
+                                    style="color: #156093 !important;"></i>Phone: +91 98765
+                                43210</li>
+                            <li style="color: #353f4f !important;"><i class="fas fa-map-marker-alt text-primary me-2"
+                                    style="color: #156093 !important;"></i>Address:
+                                C-403,Tower C Bhutani Techno-Park
+                                Sector-127 Noida</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <svg style="position: fixed; top: 100vh">
+            <defs>
+                <filter id="blob">
+                    <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"></feGaussianBlur>
+                    <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9"
+                        result="blob">
+                    </feColorMatrix>
+                </filter>
+            </defs>
+        </svg>
+    </div>
+    <svg style="position: fixed; top: 100vh">
+        <defs>
+            <filter id="blob">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"></feGaussianBlur>
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9"
+                    result="blob">
+                </feColorMatrix>
+            </filter>
+        </defs>
+    </svg>
+    <div class="container-fluid copyright py-4" style="background-color: #1E1E2F;">
+        <span class="text-white" style="display: flex; align-items: center; justify-content: center; "><a
+                style="text-decoration: none; color: white;" href="#"><i class="fas fa-copyright text-light me-2"></i>
+                Next Level Creation</a>, All right reserved.</span>
+    </div>
+
+    <script defer>
+        function toggleContentVisibility() {
+            const shouldHide = window.innerWidth < 1700;
+            document.querySelectorAll('.hide').forEach(el => {
+                el.style.display = shouldHide ? 'none' : '';
+            });
+        }
+        window.addEventListener('resize', toggleContentVisibility);
+        window.addEventListener('DOMContentLoaded', toggleContentVisibility);
+    </script>
+    <script>
+        // navbar
+
+        (function () {
+            const navToggle = document.getElementById('navToggle');
+            const navLinks = document.getElementById('navLinks');
+            const breakpoint = 900; // matches CSS media query
+
+            function closeMenu() {
+                if (!navLinks || !navToggle) return;
+                navLinks.classList.remove('open');
+                navToggle.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+                document.body.classList.remove('no-scroll');
+            }
+
+            function openMenu() {
+                if (!navLinks || !navToggle) return;
+                navLinks.classList.add('open');
+                navToggle.classList.add('open');
+                navToggle.setAttribute('aria-expanded', 'true');
+                document.body.classList.add('no-scroll');
+            }
+
+            function toggleMenu() {
+                if (!navLinks || !navToggle) return;
+                if (navLinks.classList.contains('open')) {
+                    closeMenu();
+                } else {
+                    openMenu();
+                }
+            }
+
+            // Protect in case script loads before DOM (should be loaded at end of body)
+            function init() {
+                if (!navToggle || !navLinks) return;
+
+                navToggle.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    toggleMenu();
+                });
+
+                // Close button inside the drawer
+                const navClose = document.getElementById('navClose');
+                if (navClose) {
+                    navClose.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        closeMenu();
+                    });
+                }
+
+                // Close the menu when a nav link is clicked (use event delegation)
+                navLinks.addEventListener('click', function (e) {
+                    if (e.target.tagName === 'A' && window.innerWidth <= breakpoint) {
+                        closeMenu();
+                    }
+                });
+
+                // Close drawer if resizing to desktop width
+                window.addEventListener('resize', function () {
+                    if (window.innerWidth > breakpoint) closeMenu();
+                });
+
+                // Close menu on Escape key or the 'i' key (case-insensitive)
+                // but ignore when the user is typing into a form control or contenteditable.
+                document.addEventListener('keydown', function (e) {
+                    const active = document.activeElement;
+                    const isTyping = active && (
+                        active.tagName === 'INPUT' ||
+                        active.tagName === 'TEXTAREA' ||
+                        active.isContentEditable
+                    );
+
+                    if (isTyping) return; // don't intercept keys while typing
+
+                    // Normalize key and handle
+                    const key = (e.key || '').toString();
+
+                    if (key === 'Escape' || key === 'Esc') {
+                        if (navLinks.classList.contains('open')) closeMenu();
+                        return;
+                    }
+
+                    if (key.toLowerCase() === 'i') {
+                        // Only treat 'i' as a close shortcut in mobile/drawer mode
+                        if (navLinks.classList.contains('open') && window.innerWidth <= breakpoint) {
+                            e.preventDefault();
+                            closeMenu();
+                        }
+                    }
+                });
+
+                // Close menu when clicking outside
+                document.addEventListener('click', function (e) {
+                    if (window.innerWidth <= breakpoint) {
+                        if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
+                            closeMenu();
+                        }
+                    }
+                });
+            }
+
+            // If DOM already ready (script placed at end of body) init immediately
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', init);
+            } else {
+                init();
+            }
+        })();        
+    </script>
+
+    <!-- from service copy html -->
+    <script>
+
+        // --- JavaScript for Scroll-based Fade-in Animation ---
+        document.addEventListener("DOMContentLoaded", function () {
+            const elements = document.querySelectorAll('.fade-in');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('appear');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+            });
+
+            elements.forEach(el => {
+                observer.observe(el);
+            });
+        });
+        // --- JavaScript to make dots functional (optional: example for a slider) ---
+        const dots = document.querySelectorAll('.pagination-dots .dot');
+        dots.forEach(dot => {
+            dot.addEventListener('click', function () {
+                // Remove active state from all
+                dots.forEach(d => {
+                    d.classList.remove('dot-active');
+                    d.classList.add('dot-inactive');
+                });
+                // Add active state to the clicked dot
+                this.classList.remove('dot-inactive');
+                this.classList.add('dot-active');
+
+                // In a real project, you would trigger a content change here
+                console.log("Navigating to Service: " + this.textContent);
+            });
+        });
+
+
+
+        function animateCount(target, endValue) {
+            let start = 0;
+            let duration = 3000; // 3 seconds
+            let increment = endValue / (duration / 16); // 16ms per frame (approx 60fps)
+
+            function updateCounter() {
+                start += increment;
+                if (start >= endValue) {
+                    start = endValue;
+                    clearInterval(interval);
+                }
+                document.querySelector(target).textContent = Math.floor(start) + "+";
+            }
+
+            let interval = setInterval(updateCounter, 16);
+        }
+
+        // Intersection Observer to trigger animation on scroll
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCount("#count1", 189);
+                    animateCount("#count2", 4);
+                    animateCount("#count3", 76);
+                    animateCount("#count4", 19);
+                    observer.disconnect(); // Ensure animation runs only once
+                }
+            });
+        }, { threshold: 0.6 });
+
+        // Observe the stats section
+        const section = document.querySelector('.growth-section');
+        observer.observe(section);
+
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+            const faqItems = document.querySelectorAll(".faq-item");
+
+            faqItems.forEach(item => {
+                const question = item.querySelector(".faq-question");
+                const answer = item.querySelector(".faq-answer");
+                const icon = item.querySelector(".icon");
+
+                question.addEventListener("click", function () {
+                    // Hide all other answers
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.querySelector(".faq-answer").style.display = "none";
+                            otherItem.querySelector(".icon").textContent = "+";
+                        }
+                    });
+
+                    // Toggle the selected answer
+                    if (answer.style.display === "block") {
+                        answer.style.display = "none";
+                        icon.textContent = "+";
+                    } else {
+                        answer.style.display = "block";
+                        icon.textContent = "-";
+                    }
+                });
+            });
+        });
+
+
+    </script>
+
+</body>
+
+</html>
